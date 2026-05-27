@@ -1,0 +1,43 @@
+*{
+    padding:0;
+    margin:0;
+}
+
+body{
+    background-color:blanchedalmond;
+    display:flex;
+    justify-content:center;
+}
+
+.todo-container{
+    background-color:white;
+    border-radius:5px;
+    margin-top : 100px;
+    padding:1rem;
+}
+
+#input{
+    height:1.5rem;
+    margin:10px;
+}
+
+h1{
+    text-align: center;
+}
+#addBtn{
+    height:1.5rem;
+    margin:10px;
+    width:2rem;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px;
+  border-bottom: 1px solid #ddd;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
